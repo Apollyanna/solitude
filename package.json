@@ -1,0 +1,15 @@
+{
+  "name": "classifieds-platform",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Plataforma internacional de classificados, publicidade e conteúdo editorial (HTML/CSS/JS + Supabase).",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node server/index.js",
+    "test": "node --test tests/"
+  }
+}
